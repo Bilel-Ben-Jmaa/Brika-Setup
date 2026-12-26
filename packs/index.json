@@ -62,7 +62,7 @@
    "id": "diba",
    "version": 4,
    "order": 4,
-   "name": "DI-BA",
+   "name": "DIBA",
    "group": "Mes applications",
    "animated": true,
    "roles": {
@@ -82,16 +82,16 @@
     "Hand": "Hand.cur"
    },
    "file": "diba-4.zip",
-   "size": 2117663,
-   "sha256": "08ee2cd36372199dcd2b43f6a416b908e885cc8924990ab285e2e5b76990bc2d",
+   "size": 2117662,
+   "sha256": "8392157b5f6c80506b82ba0f877bc447d3ac04c52c9d53fd477189791dafa6ca",
    "preview": "diba-4-apercu.zip",
-   "previewSha256": "0f1d47d0b60e36dda880d327e30691e0591fb82f58017f8f1b791f147f105d4f"
+   "previewSha256": "b911bdffa5a611215e66a7bde0da228deb17dcf9f57c670db222cb20db1a9c1f"
   },
   {
-   "id": "bilel",
-   "version": 4,
+   "id": "arx-soleil",
+   "version": 5,
    "order": 5,
-   "name": "Marque Bilel",
+   "name": "ARX soleil",
    "group": "Mes applications",
    "animated": true,
    "roles": {
@@ -111,19 +111,275 @@
     "Hand": "Hand.cur"
    },
    "names": {
-    "en": "Bilel’s mark",
-    "ar": "علامة بلال"
+    "en": "ARX sun",
+    "ar": "ARX شمس"
    },
-   "file": "bilel-4.zip",
-   "size": 1505826,
-   "sha256": "158e1c3dc3a856c30107fb48d3647f0a5660d4f97f7a5c6450c2b5f359d05bfb",
-   "preview": "bilel-4-apercu.zip",
-   "previewSha256": "dcc8d3231b818d8d920167323d732fb89501093d2dd4c4bdc8cb929d0df37744"
+   "file": "arx-soleil-5.zip",
+   "size": 1582548,
+   "sha256": "191003de93418a677b9f9a2d19a40ff8bcd9c65f798201eede975dc87b505858",
+   "preview": "arx-soleil-5-apercu.zip",
+   "previewSha256": "08e7947b1af8ef7e4a019d05627bef32cdfcb3743dcd9965a5fab6e7036ef5d2"
+  },
+  {
+   "id": "chakchoka-oeuf",
+   "version": 5,
+   "order": 6,
+   "name": "ChakChoka œuf",
+   "group": "Mes applications",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "ChakChoka egg",
+    "ar": "ChakChoka بيضة"
+   },
+   "file": "chakchoka-oeuf-5.zip",
+   "size": 1616611,
+   "sha256": "d7b6f2992b5399458e6cd846a51f086848a0f8486032eb71031c36602b2a826e",
+   "preview": "chakchoka-oeuf-5-apercu.zip",
+   "previewSha256": "b2af9438edf534e0c83f2d33d0841826c9377109df19a7306552d73ab9397954"
+  },
+  {
+   "id": "diba-trace",
+   "version": 5,
+   "order": 7,
+   "name": "DIBA tracé",
+   "group": "Mes applications",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "DIBA drawn",
+    "ar": "DIBA مرسوم"
+   },
+   "file": "diba-trace-5.zip",
+   "size": 1622402,
+   "sha256": "95ceea19af0cc15ae17126df80695708dc02e2789a90f1d67752db3ae319f567",
+   "preview": "diba-trace-5-apercu.zip",
+   "previewSha256": "42f556f68f8357343973803ee3635e37a859bb2cabf784b5679ba44d08c19755"
+  },
+  {
+   "id": "dicm",
+   "version": 5,
+   "order": 8,
+   "name": "DICM",
+   "group": "Mes applications",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "file": "dicm-5.zip",
+   "size": 1657390,
+   "sha256": "7f735dafa98f63a5fc95f89268a6c915a5d05ed900177a2e02f70feae38effe5",
+   "preview": "dicm-5-apercu.zip",
+   "previewSha256": "d8cbf584794d07269483cf62addbd0740d20d0406735f44a8a6a89eb35c87ec9"
+  },
+  {
+   "id": "dioa",
+   "version": 5,
+   "order": 9,
+   "name": "DIOA",
+   "group": "Mes applications",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "file": "dioa-5.zip",
+   "size": 1659697,
+   "sha256": "18797cb423a62cb991527e863f4dc4cb52ef38bad81c36054b2da87d74739b00",
+   "preview": "dioa-5-apercu.zip",
+   "previewSha256": "992a50764bb97bd9d05d583efcc65ac52b75dc94528f6fc9b77aaaf56a81515b"
+  },
+  {
+   "id": "bilel",
+   "version": 5,
+   "order": 10,
+   "name": "Bilel noir",
+   "group": "Bilel",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Bilel black",
+    "ar": "بلال أسود"
+   },
+   "file": "bilel-5.zip",
+   "size": 1446987,
+   "sha256": "4d3f58c5251312bdbcf0bf2fd32997f8e5c5e56a39674cdbb383e2b9b5057ab2",
+   "preview": "bilel-5-apercu.zip",
+   "previewSha256": "dfe06b23d88d7ba056fad687bb9dcfbfb755d8b66a805d68b1300a4b70d017fb"
+  },
+  {
+   "id": "bilel-or",
+   "version": 5,
+   "order": 11,
+   "name": "Bilel doré",
+   "group": "Bilel",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Bilel gold",
+    "ar": "بلال ذهبي"
+   },
+   "file": "bilel-or-5.zip",
+   "size": 1812696,
+   "sha256": "b2325589173d830b7847af556fc60444d35106713f41d6806a8a600a8088d532",
+   "preview": "bilel-or-5-apercu.zip",
+   "previewSha256": "2c03b7d6c11e64f144af66b9400636c7399346595757667df2cb98fd46632675"
+  },
+  {
+   "id": "nokta",
+   "version": 5,
+   "order": 12,
+   "name": "Nokta",
+   "group": "Bilel",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Nokta",
+    "ar": "نقطة"
+   },
+   "file": "nokta-5.zip",
+   "size": 1183037,
+   "sha256": "f7084be162a59deb9b30e8aafe782d83b0190518bb1b632a6a5fc0dd4910e7fd",
+   "preview": "nokta-5-apercu.zip",
+   "previewSha256": "602907aca80c8dd5a13ada3f560d0bb589f544119dcbd9c365e5078c146f9e11"
+  },
+  {
+   "id": "qalam",
+   "version": 5,
+   "order": 13,
+   "name": "Qalam",
+   "group": "Bilel",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Qalam",
+    "ar": "قلم"
+   },
+   "file": "qalam-5.zip",
+   "size": 1876243,
+   "sha256": "1203801226edaf6f255973abcd67a5a2c87fd9419d2b98f0e07162a6b9816e2e",
+   "preview": "qalam-5-apercu.zip",
+   "previewSha256": "7d45bfac0677da7fba1aa80a914e4e2242ad5e22cdc22e249f51a00586351209"
   },
   {
    "id": "mechmech",
    "version": 4,
-   "order": 6,
+   "order": 14,
    "name": "Mechmech",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -149,14 +405,14 @@
    },
    "file": "mechmech-4.zip",
    "size": 355058,
-   "sha256": "278af76a42ec6e4b09bf4346a9fcf4bf8359acf1067441ddd4f1ea234be6f13d",
+   "sha256": "9b9ff5c3cf77d7e1f6a494428db0217fce75c8b4750fb7d1f6c1eb2f221a73f9",
    "preview": "mechmech-4-apercu.zip",
-   "previewSha256": "706b966150fd3faa315927c91f14d9beafb9b470f7542be86736f874f3453763"
+   "previewSha256": "636de23673fc5d5989203bb2f9d5fb7cfb9d5ef54ceed45b578ad488b9c222ec"
   },
   {
    "id": "coeur",
    "version": 4,
-   "order": 7,
+   "order": 15,
    "name": "Cœur",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -181,15 +437,15 @@
     "ar": "قلب"
    },
    "file": "coeur-4.zip",
-   "size": 1015459,
-   "sha256": "ec1ff1cefb559684ffaf3fff784fee9b68a46414854032827faa37cb4ab8982f",
+   "size": 1015460,
+   "sha256": "3384e343c11e6244430134523990a8cb4970fecc11f0ca65afc398ef65e3627c",
    "preview": "coeur-4-apercu.zip",
-   "previewSha256": "0c613bcec4a2c04ebc8185e549b935a161d5c25227e0f3dd83e5c3b069277dad"
+   "previewSha256": "b2812ff82d393f22886cbae3c69da0370c404d2e9943f3371eceecc370a5a9b2"
   },
   {
    "id": "vespa",
    "version": 4,
-   "order": 8,
+   "order": 16,
    "name": "Vespa",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -214,15 +470,15 @@
     "ar": "فيسبا"
    },
    "file": "vespa-4.zip",
-   "size": 442343,
-   "sha256": "077c6b7a840408fe83ba1c4f79ffe9d42090c27c6dfd73b1ed51495d8752839f",
+   "size": 442345,
+   "sha256": "1ec9daf959da3f11c93e510f694d5c84b48c8cfd4590f3d50d47ed206bbfcce0",
    "preview": "vespa-4-apercu.zip",
-   "previewSha256": "3b95efc13e45cd0ed2b8c5913c3f333867b56243118c8de7b941810414a8d229"
+   "previewSha256": "71fa186f370734f27b76a8108393d173da9ad1e542087000a40049239683f905"
   },
   {
    "id": "bambalouni",
    "version": 4,
-   "order": 9,
+   "order": 17,
    "name": "Bambalouni",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -247,15 +503,147 @@
     "ar": "بمبالوني"
    },
    "file": "bambalouni-4.zip",
-   "size": 1571446,
-   "sha256": "ae46c910dbbf482ac7fcf2cd35048f17f27ce818506e00a04d7227978493cc81",
+   "size": 1571448,
+   "sha256": "f4ee07d023b2f0371ba2538929a5e1c02ec26b9a181e61594ed803534421c256",
    "preview": "bambalouni-4-apercu.zip",
-   "previewSha256": "73004de8b747a0b8b564c8d263fe3d368acc6bfd50b5d16edca72e357f7ca480"
+   "previewSha256": "30cbe273136d5dea39737f8bd4bdc3bd91af1ad636e9dd9aebb3f656df1b67d8"
+  },
+  {
+   "id": "papillon",
+   "version": 5,
+   "order": 18,
+   "name": "Papillon",
+   "group": "Lamet Lahbeb",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Butterfly",
+    "ar": "فراشة"
+   },
+   "file": "papillon-5.zip",
+   "size": 405947,
+   "sha256": "7abd0a815e568ad086c867f888b5177d03661184260d071d5b637d4f2fd566b1",
+   "preview": "papillon-5-apercu.zip",
+   "previewSha256": "bd48090832e3903e9ddef9aed330c265b275d485894224732e8ea05ca7496231"
+  },
+  {
+   "id": "rose",
+   "version": 5,
+   "order": 19,
+   "name": "Rose",
+   "group": "Lamet Lahbeb",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Rose",
+    "ar": "وردة"
+   },
+   "file": "rose-5.zip",
+   "size": 1237463,
+   "sha256": "b229a4a66fd1b2c71a27a10f1adc37653c6e8ffe1f371e5627ce02916b3bce52",
+   "preview": "rose-5-apercu.zip",
+   "previewSha256": "3f2d89c608c87fbf0d9c3090446b587a5581175e3bc25fd1c974763779da0cf3"
+  },
+  {
+   "id": "ballon",
+   "version": 5,
+   "order": 20,
+   "name": "Ballon",
+   "group": "Lamet Lahbeb",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Ball",
+    "ar": "كرة"
+   },
+   "file": "ballon-5.zip",
+   "size": 1746004,
+   "sha256": "b13126a5e215f3f537c5632f49090eb0c712392f744df9f7ad0ae384a65610c2",
+   "preview": "ballon-5-apercu.zip",
+   "previewSha256": "7618fca9d95914d6f24fac6002096e20fb8f2bfa0930f1ae35f431b89ef8bc96"
+  },
+  {
+   "id": "moto",
+   "version": 5,
+   "order": 21,
+   "name": "Moto",
+   "group": "Lamet Lahbeb",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Motorbike",
+    "ar": "دراجة نارية"
+   },
+   "file": "moto-5.zip",
+   "size": 512347,
+   "sha256": "d17d8980f45992864eadc9562f501abe90a128eac2a37132ee1b1775d59e9042",
+   "preview": "moto-5-apercu.zip",
+   "previewSha256": "25dc2f2d16af16d61361f98f300f05ad9bf734f57b34976d14f2fe74532c79f2"
   },
   {
    "id": "neon",
    "version": 4,
-   "order": 10,
+   "order": 22,
    "name": "Néon",
    "group": "Classique",
    "animated": true,
@@ -281,14 +669,14 @@
    },
    "file": "neon-4.zip",
    "size": 1814753,
-   "sha256": "150fc976643a57a67f35d04c68480b7b3d08908b695ca34f93a515ac0b88b604",
+   "sha256": "b6572659f7e5a63f7071cbcb3c8a67bfd957169aeb9af00bac82ab24a8392118",
    "preview": "neon-4-apercu.zip",
-   "previewSha256": "a0e1055c1acc79b888005d6c9fcef7bd0e5efa77b53424ad735f7caaa68cd5db"
+   "previewSha256": "14cfa56febe967c027b3c3af66358b0c5d130653d5a447b49a237239b3a22d07"
   },
   {
    "id": "pixel",
    "version": 4,
-   "order": 11,
+   "order": 23,
    "name": "Pixel",
    "group": "Classique",
    "animated": true,
@@ -314,14 +702,14 @@
    },
    "file": "pixel-4.zip",
    "size": 259346,
-   "sha256": "730228b67aeeb3e2cf99fd53891448aaf6bb93b35608bc1d5e5ab66bb72c936e",
+   "sha256": "127fed1a6b9c4ee3f48064f66d260a16ea82d1d6543a41f69d67b1fd02310c69",
    "preview": "pixel-4-apercu.zip",
-   "previewSha256": "2e14379947c096950d57f4672944017df5cef67b1199d913be71133d0a1aecb1"
+   "previewSha256": "68b19e026ff268feee3b4a0773b6b75d83aa0015fb19b88d8094fa555365bc2b"
   },
   {
    "id": "coucher",
    "version": 4,
-   "order": 12,
+   "order": 24,
    "name": "Coucher de soleil",
    "group": "Classique",
    "animated": true,
@@ -346,15 +734,48 @@
     "ar": "غروب الشمس"
    },
    "file": "coucher-4.zip",
-   "size": 1937348,
-   "sha256": "60e9a9cab1ad0c8790b0e172f17bcee1a38022d440a2fcfde2824790553b8ade",
+   "size": 1937347,
+   "sha256": "ad77014bd818e6880f2974111666a62cec6c97e29deeae673dfb491e9aa08cf3",
    "preview": "coucher-4-apercu.zip",
-   "previewSha256": "0fa51bac469ea16a6a77086999e1bca0c87b0c23d5fb78abef9005281adb1660"
+   "previewSha256": "9a0ff7360cc1ce69a3b7aa10a07bc79fe8fa38b1b690eba325ac97af5aedd43f"
+  },
+  {
+   "id": "sidibou",
+   "version": 5,
+   "order": 25,
+   "name": "Sidi Bou Saïd",
+   "group": "Classique",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Sidi Bou Said",
+    "ar": "سيدي بو سعيد"
+   },
+   "file": "sidibou-5.zip",
+   "size": 1999702,
+   "sha256": "9f3177b9052ec618007ca05ae10256b691491419478fcd3bfc2fabe6dd528f0b",
+   "preview": "sidibou-5-apercu.zip",
+   "previewSha256": "684b9678ee5ac31a082e072af6ef9b1f9f2ec5ce4ab461162a1f25273ae31e93"
   },
   {
    "id": "encre",
    "version": 4,
-   "order": 14,
+   "order": 27,
    "name": "Encre",
    "group": "Classique",
    "animated": false,
@@ -379,15 +800,15 @@
     "ar": "حبر"
    },
    "file": "encre-4.zip",
-   "size": 133011,
-   "sha256": "7553aec0c5de42ef517a0d6d3e5717f15720b8efb48a90d0543210b3619672b3",
+   "size": 133013,
+   "sha256": "ebd54a6f0119ef679031d65fd428db614c96c6ded62bbd3d924c9d08f22330a5",
    "preview": "encre-4-apercu.zip",
-   "previewSha256": "197c20a17347523900cf27ca94f6276cdc2531a87df6442cafbdb07147ee47ef"
+   "previewSha256": "948d104bd2fac143270a7742cebba8bac24dd55312394caa4cbedce195df2f96"
   },
   {
    "id": "zellige",
    "version": 4,
-   "order": 15,
+   "order": 28,
    "name": "Zellige",
    "group": "Classique",
    "animated": false,
@@ -413,9 +834,42 @@
    },
    "file": "zellige-4.zip",
    "size": 191825,
-   "sha256": "992f132e3cb47a310384ebf63af98199e65ace18a8e7bcadab3db7fb982307ea",
+   "sha256": "6330b2bd57d5cbca48bbe577c9c340b2da24328b918f49bcb46b1f268c58e73e",
    "preview": "zellige-4-apercu.zip",
-   "previewSha256": "00dea519dfac87ec489e7e516ee2f4857e06f0ebe5619cede98e9a4e7ba1e883"
+   "previewSha256": "13bcc1da5e82c06443f74622a154b08836a1120084a6b26791dffabeaf02bcc2"
+  },
+  {
+   "id": "menthe",
+   "version": 5,
+   "order": 29,
+   "name": "Menthe",
+   "group": "Classique",
+   "animated": false,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.cur",
+    "Wait": "Wait.cur",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Mint",
+    "ar": "نعناع"
+   },
+   "file": "menthe-5.zip",
+   "size": 192643,
+   "sha256": "f7fde1233544851073cd8972dc187357e776b727ff6be0e2b07b2f6e233b4878",
+   "preview": "menthe-5-apercu.zip",
+   "previewSha256": "c6523a89519376e19c473e6146533281b1af15e47574f8cc69a82dfca3db49ed"
   }
  ]
 }

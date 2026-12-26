@@ -4,7 +4,9 @@
 
 **Normal and animated cursors for Windows 10 and 11.** Choose a pack and its size: everything applies in one click.
 
-- 16 packs of original cursors, normal and animated
+**[Download Brika](https://github.com/Bilel-Ben-Jmaa/Brika-Setup/releases/latest)**
+
+- 30 packs of original cursors, normal and animated
 - 6 sizes, from 24 to 128 pixels
 - Your own `.cur` and `.ani` files become a pack
 - Your previous cursors come back exactly as they were, at any time
