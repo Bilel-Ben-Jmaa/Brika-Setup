@@ -4,7 +4,7 @@
 
 **Normal and animated cursors for Windows 10 and 11.** Choose a pack and its size: everything applies in one click.
 
-The app itself is coming soon.
+**[Download Brika](https://github.com/Bilel-Ben-Jmaa/Brika-Setup/releases/latest)** for Windows 10 or 11. You can try each pack before installing it.
 
 - 56 packs of original cursors, normal and animated
 - 6 sizes, from 24 to 128 pixels
