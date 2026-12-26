@@ -216,8 +216,8 @@
    "previewSha256": "44e4a041a1b9f2de743e053cb15c3e3cab0a8c40ecfdf119ddcea87421177322"
   },
   {
-   "id": "arx",
-   "version": 4,
+   "id": "arx-soleil",
+   "version": 5,
    "order": 9,
    "name": "ARX",
    "group": "Mes applications",
@@ -238,17 +238,17 @@
     "UpArrow": "UpArrow.cur",
     "Hand": "Hand.cur"
    },
-   "file": "arx-4.zip",
-   "size": 1533070,
-   "sha256": "979a960fafb2910985a87010bfb839fd69776a3e4fd3865f245c7e97a12c602f",
-   "preview": "arx-4-apercu.zip",
-   "previewSha256": "ffb6ae674b1637b42c59287b4b9606414d37d82c2e8713fa3b4029befd98962c"
+   "file": "arx-soleil-5.zip",
+   "size": 1582523,
+   "sha256": "ad565dfb0932a9a73699eb9f0bb5bc40918f666fb571365d866af81c78efbce5",
+   "preview": "arx-soleil-5-apercu.zip",
+   "previewSha256": "945e927e3d39670726821e4c1752624bedc26dcba5b8f2732e1a0528654c12b8"
   },
   {
-   "id": "arx-soleil",
-   "version": 5,
+   "id": "arx",
+   "version": 4,
    "order": 10,
-   "name": "ARX soleil",
+   "name": "ARX noir",
    "group": "Mes applications",
    "animated": true,
    "roles": {
@@ -268,18 +268,18 @@
     "Hand": "Hand.cur"
    },
    "names": {
-    "en": "ARX sun",
-    "ar": "ARX شمس"
+    "en": "ARX black",
+    "ar": "ARX أسود"
    },
-   "file": "arx-soleil-5.zip",
-   "size": 1582548,
-   "sha256": "191003de93418a677b9f9a2d19a40ff8bcd9c65f798201eede975dc87b505858",
-   "preview": "arx-soleil-5-apercu.zip",
-   "previewSha256": "08e7947b1af8ef7e4a019d05627bef32cdfcb3743dcd9965a5fab6e7036ef5d2"
+   "file": "arx-4.zip",
+   "size": 1533109,
+   "sha256": "4c40607bd021823ad56a18635377f03f54851bd37bf17ec2fab71cd91759fff0",
+   "preview": "arx-4-apercu.zip",
+   "previewSha256": "90940f64d0c2f122584bc72ef0e6ec20161204eef0d9bbf12d4f5072e8748420"
   },
   {
    "id": "bilel-trace",
-   "version": 5,
+   "version": 7,
    "order": 11,
    "name": "Bilel tracé blanc",
    "group": "Bilel",
@@ -304,15 +304,15 @@
     "en": "Bilel drawn, white",
     "ar": "بلال مرسوم أبيض"
    },
-   "file": "bilel-trace-5.zip",
-   "size": 1307194,
-   "sha256": "a44ec6aa4a5675c5bbb1b79319018d2f70bb0fa53180d57c248ac3e4481c47d6",
-   "preview": "bilel-trace-5-apercu.zip",
-   "previewSha256": "d46bb68deaefcee9388265036a3bf0126415073e13e5a75b7df670cc61985af1"
+   "file": "bilel-trace-7.zip",
+   "size": 1242555,
+   "sha256": "4824de28cbeb80826b96a3c6945237695a10cbd78c655bdfb6eb768e4bff3e8f",
+   "preview": "bilel-trace-7-apercu.zip",
+   "previewSha256": "8aebe180723c59b206ac9d24daae6d2f874fdc96774f95a7c7393ab5a451d781"
   },
   {
    "id": "bilel-trace-noir",
-   "version": 5,
+   "version": 7,
    "order": 12,
    "name": "Bilel tracé noir",
    "group": "Bilel",
@@ -337,11 +337,11 @@
     "en": "Bilel drawn, black",
     "ar": "بلال مرسوم أسود"
    },
-   "file": "bilel-trace-noir-5.zip",
-   "size": 1292301,
-   "sha256": "e6baef15d317cd1f71bb8f6010b22e5a2363d909ca5d1385c1a415209f88b1ab",
-   "preview": "bilel-trace-noir-5-apercu.zip",
-   "previewSha256": "5e0f7159de59e4d10b21611845aa50b09b7d2cb498d2173b0b4fa375734f9a4c"
+   "file": "bilel-trace-noir-7.zip",
+   "size": 1231173,
+   "sha256": "7a16e700bc1598b9186efb4f364efa55b6db4f950d1b9398b8bd11fceaf3d84d",
+   "preview": "bilel-trace-noir-7-apercu.zip",
+   "previewSha256": "297d2608b18c68ccc904f5540fcc5bae7f70e65d1441dc5f6c0cefd4220cf075"
   },
   {
    "id": "bilel-3d-blanc",
@@ -410,9 +410,75 @@
    "previewSha256": "c5cdfa396adf0a75d3957b289e7061407721d22e1d1f6c8ef0a33d047c8f781d"
   },
   {
+   "id": "bilel-3d-argent-blanc",
+   "version": 7,
+   "order": 15,
+   "name": "Bilel 3D argent blanc",
+   "group": "Bilel",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Bilel 3D silver, white",
+    "ar": "بلال 3D فضي أبيض"
+   },
+   "file": "bilel-3d-argent-blanc-7.zip",
+   "size": 1623371,
+   "sha256": "a8b8da9683fed5babd091ff44941f7f7e088f87e6bad9fccf937885d146c9a53",
+   "preview": "bilel-3d-argent-blanc-7-apercu.zip",
+   "previewSha256": "59f5b93a65c4dda1bd59dab22fa834290578cfdd1555c7ddd14907263571e7e7"
+  },
+  {
+   "id": "bilel-3d-argent",
+   "version": 7,
+   "order": 16,
+   "name": "Bilel 3D argent noir",
+   "group": "Bilel",
+   "animated": true,
+   "roles": {
+    "Arrow": "Arrow.cur",
+    "Help": "Help.cur",
+    "AppStarting": "AppStarting.ani",
+    "Wait": "Wait.ani",
+    "Crosshair": "Crosshair.cur",
+    "IBeam": "IBeam.cur",
+    "No": "No.cur",
+    "SizeNS": "SizeNS.cur",
+    "SizeWE": "SizeWE.cur",
+    "SizeNWSE": "SizeNWSE.cur",
+    "SizeNESW": "SizeNESW.cur",
+    "SizeAll": "SizeAll.cur",
+    "UpArrow": "UpArrow.cur",
+    "Hand": "Hand.cur"
+   },
+   "names": {
+    "en": "Bilel 3D silver, black",
+    "ar": "بلال 3D فضي أسود"
+   },
+   "file": "bilel-3d-argent-7.zip",
+   "size": 1563677,
+   "sha256": "88e74510a69ef977fc61a6571c21027929365e6af206c59fcdeeae8776a642fa",
+   "preview": "bilel-3d-argent-7-apercu.zip",
+   "previewSha256": "8ce58a1afc485f60efaa937b502bf7aa44b8f189f6d09cefe852e5df63662e86"
+  },
+  {
    "id": "bilel-blanc",
    "version": 6,
-   "order": 15,
+   "order": 17,
    "name": "Bilel blanc",
    "group": "Bilel",
    "animated": true,
@@ -445,7 +511,7 @@
   {
    "id": "bilel",
    "version": 6,
-   "order": 16,
+   "order": 18,
    "name": "Bilel noir",
    "group": "Bilel",
    "animated": true,
@@ -478,7 +544,7 @@
   {
    "id": "bilel-or-blanc",
    "version": 6,
-   "order": 17,
+   "order": 19,
    "name": "Bilel doré blanc",
    "group": "Bilel",
    "animated": true,
@@ -511,7 +577,7 @@
   {
    "id": "bilel-or",
    "version": 6,
-   "order": 18,
+   "order": 20,
    "name": "Bilel doré noir",
    "group": "Bilel",
    "animated": true,
@@ -544,7 +610,7 @@
   {
    "id": "ami-mo9",
    "version": 6,
-   "order": 19,
+   "order": 21,
    "name": "Mo9",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -577,7 +643,7 @@
   {
    "id": "ami-azzouz",
    "version": 6,
-   "order": 20,
+   "order": 22,
    "name": "Azouze",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -610,7 +676,7 @@
   {
    "id": "ami-bilel",
    "version": 6,
-   "order": 21,
+   "order": 23,
    "name": "Bilel",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -643,7 +709,7 @@
   {
    "id": "ami-rhouma",
    "version": 6,
-   "order": 22,
+   "order": 24,
    "name": "Rhouma",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -676,7 +742,7 @@
   {
    "id": "ami-bechir",
    "version": 6,
-   "order": 23,
+   "order": 25,
    "name": "Bechir",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -709,7 +775,7 @@
   {
    "id": "ami-belha",
    "version": 6,
-   "order": 24,
+   "order": 26,
    "name": "Belha",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -742,7 +808,7 @@
   {
    "id": "ami-dali",
    "version": 6,
-   "order": 25,
+   "order": 27,
    "name": "Dali",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -774,8 +840,8 @@
   },
   {
    "id": "ami-zak",
-   "version": 6,
-   "order": 26,
+   "version": 7,
+   "order": 28,
    "name": "Zak",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -799,16 +865,16 @@
     "en": "Zak",
     "ar": "زاك"
    },
-   "file": "ami-zak-6.zip",
-   "size": 431571,
-   "sha256": "c4353380b38be7aefbd7325b2deaa9a952ef3a910c6320bcb02f64cfc3a2e0df",
-   "preview": "ami-zak-6-apercu.zip",
-   "previewSha256": "4b0ddc0ad348361fe0c6c77491fade4c9413c61278c14a7bde7b8edd422c6dfa"
+   "file": "ami-zak-7.zip",
+   "size": 433502,
+   "sha256": "9463b25a6ef69d01074efd7e93fb7751a419771a3e0a328c473baaa02b330251",
+   "preview": "ami-zak-7-apercu.zip",
+   "previewSha256": "57027a70a94a7b0c0fe5a55d2cd396eb0625e00ac3ca23207dee3374ff2f32f9"
   },
   {
    "id": "ami-roua",
    "version": 6,
-   "order": 27,
+   "order": 29,
    "name": "Roua",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -841,7 +907,7 @@
   {
    "id": "ami-oumaima",
    "version": 6,
-   "order": 28,
+   "order": 30,
    "name": "Oumaima",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -874,7 +940,7 @@
   {
    "id": "ami-aroua",
    "version": 6,
-   "order": 29,
+   "order": 31,
    "name": "Aroua",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -907,7 +973,7 @@
   {
    "id": "ami-nour",
    "version": 6,
-   "order": 30,
+   "order": 32,
    "name": "Nour",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -940,7 +1006,7 @@
   {
    "id": "ami-amal",
    "version": 6,
-   "order": 31,
+   "order": 33,
    "name": "Amal",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -972,8 +1038,8 @@
   },
   {
    "id": "ami-sondes",
-   "version": 6,
-   "order": 32,
+   "version": 7,
+   "order": 34,
    "name": "Sendes",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -997,16 +1063,16 @@
     "en": "Sendes",
     "ar": "سندس"
    },
-   "file": "ami-sondes-6.zip",
-   "size": 350818,
-   "sha256": "65c0f7535cf5634841ff3f4ee28ad90a0dfc2dc54eceb4fefa29667a5a140ef6",
-   "preview": "ami-sondes-6-apercu.zip",
-   "previewSha256": "82418b92021bf2f2c1ff5cc0b1c573d78b4323b4ecf736adf4a2c97c3054c7bc"
+   "file": "ami-sondes-7.zip",
+   "size": 352606,
+   "sha256": "36ebcda10b848219d238fba0ae008df110fb394f09c94c3ca482a4bf18dcbed1",
+   "preview": "ami-sondes-7-apercu.zip",
+   "previewSha256": "93546d88f7e2dd7cd8debec71e7e9e7a579c742b609fc5d24b5db700fd6ea794"
   },
   {
    "id": "ami-fatom",
    "version": 6,
-   "order": 33,
+   "order": 35,
    "name": "Fatom",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1039,7 +1105,7 @@
   {
    "id": "ami-feryel",
    "version": 6,
-   "order": 34,
+   "order": 36,
    "name": "Feriel",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1072,7 +1138,7 @@
   {
    "id": "ami-nermin",
    "version": 6,
-   "order": 35,
+   "order": 37,
    "name": "Nermin",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1105,7 +1171,7 @@
   {
    "id": "mechmech",
    "version": 4,
-   "order": 36,
+   "order": 38,
    "name": "Mechmech",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1138,7 +1204,7 @@
   {
    "id": "coeur",
    "version": 4,
-   "order": 37,
+   "order": 39,
    "name": "Cœur",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1171,7 +1237,7 @@
   {
    "id": "vespa",
    "version": 4,
-   "order": 38,
+   "order": 40,
    "name": "Vespa",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1204,7 +1270,7 @@
   {
    "id": "bambalouni",
    "version": 4,
-   "order": 39,
+   "order": 41,
    "name": "Bambalouni",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1237,7 +1303,7 @@
   {
    "id": "papillon",
    "version": 5,
-   "order": 40,
+   "order": 42,
    "name": "Papillon",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1270,7 +1336,7 @@
   {
    "id": "rose",
    "version": 5,
-   "order": 41,
+   "order": 43,
    "name": "Rose",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1303,7 +1369,7 @@
   {
    "id": "ballon",
    "version": 5,
-   "order": 42,
+   "order": 44,
    "name": "Ballon",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1336,7 +1402,7 @@
   {
    "id": "moto",
    "version": 5,
-   "order": 43,
+   "order": 45,
    "name": "Moto",
    "group": "Lamet Lahbeb",
    "animated": true,
@@ -1369,7 +1435,7 @@
   {
    "id": "neon",
    "version": 4,
-   "order": 44,
+   "order": 46,
    "name": "Néon",
    "group": "Classique",
    "animated": true,
@@ -1402,7 +1468,7 @@
   {
    "id": "pixel",
    "version": 4,
-   "order": 45,
+   "order": 47,
    "name": "Pixel",
    "group": "Classique",
    "animated": true,
@@ -1435,7 +1501,7 @@
   {
    "id": "coucher",
    "version": 4,
-   "order": 46,
+   "order": 48,
    "name": "Coucher de soleil",
    "group": "Classique",
    "animated": true,
@@ -1468,7 +1534,7 @@
   {
    "id": "sidibou",
    "version": 5,
-   "order": 47,
+   "order": 49,
    "name": "Sidi Bou Saïd",
    "group": "Classique",
    "animated": true,
@@ -1501,7 +1567,7 @@
   {
    "id": "nokta",
    "version": 5,
-   "order": 48,
+   "order": 50,
    "name": "Nokta",
    "group": "Classique",
    "animated": true,
@@ -1534,7 +1600,7 @@
   {
    "id": "qalam",
    "version": 5,
-   "order": 49,
+   "order": 51,
    "name": "Qalam",
    "group": "Classique",
    "animated": true,
@@ -1567,7 +1633,7 @@
   {
    "id": "encre",
    "version": 4,
-   "order": 51,
+   "order": 53,
    "name": "Encre",
    "group": "Classique",
    "animated": false,
@@ -1600,7 +1666,7 @@
   {
    "id": "zellige",
    "version": 4,
-   "order": 52,
+   "order": 54,
    "name": "Zellige",
    "group": "Classique",
    "animated": false,
@@ -1633,7 +1699,7 @@
   {
    "id": "menthe",
    "version": 5,
-   "order": 53,
+   "order": 55,
    "name": "Menthe",
    "group": "Classique",
    "animated": false,
