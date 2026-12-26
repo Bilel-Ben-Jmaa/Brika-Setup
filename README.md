@@ -6,7 +6,7 @@
 
 The app itself is coming soon.
 
-- 30 packs of original cursors, normal and animated
+- 54 packs of original cursors, normal and animated
 - 6 sizes, from 24 to 128 pixels
 - Your own `.cur` and `.ani` files become a pack
 - Your previous cursors come back exactly as they were, at any time
